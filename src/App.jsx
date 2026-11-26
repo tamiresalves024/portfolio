@@ -223,12 +223,14 @@ function App() {
           e construir soluções digitais.
         </p>
 
-        <a
-          href="mailto:tamires.alves024@gmail.com"
-          className="primary-button"
-        >
-          Entre em contato ↗
-        </a>
+       <a
+  href="https://mail.google.com/mail/?view=cm&fs=1&to=tamires.alves024@gmail.com"
+  target="_blank"
+  rel="noopener noreferrer"
+  className="primary-button"
+>
+  Entre em contato ↗
+</a>
       </section>
 
       <footer>
