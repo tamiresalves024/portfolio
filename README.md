@@ -1,16 +1,67 @@
-# React + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+# Tamires Alves | Developer Portfolio
 
-Currently, two official plugins are available:
+🌐 **Live Portfolio:** [Visit my website](https://portfolio-beta-livid-60.vercel.app/)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+A personal portfolio built to showcase my projects, technical skills, and journey as a developer.
 
-## React Compiler
+## ✨ About
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+This portfolio was created to present my work, highlight my technical knowledge, and share my evolution in software development.
 
-## Expanding the ESLint configuration
+The interface combines a modern and elegant design with a warm color palette, focusing on readability, simplicity, and user experience.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🛠️ Technologies
+
+- React
+- JavaScript
+- Vite
+- HTML5
+- CSS3
+- Git
+- GitHub
+
+## 🚀 Featured Project
+
+### NEXUS Dashboard
+
+A dashboard application developed with React and Supabase, featuring data management, authentication, and data visualization.
+
+- [Live Demo](https://nexus-dashboard-dun-seven.vercel.app/)
+- [Source Code](https://github.com/tamiresalves024/nexus-dashboard)
+
+## 🌷 Portfolio Sections
+
+- About Me
+- Skills
+- Projects
+- Contact
+
+## 💻 Run Locally
+
+To run this project on your machine:
+
+```bash
+# Clone the repository
+git clone https://github.com/tamiresalves024/portfolio.git
+
+# Enter the project folder
+cd portfolio
+
+# Install dependencies
+npm install
+
+# Start the development server
+npm run dev
+```
+
+## 📬 Contact
+
+- **Portfolio:** [Visit my website](https://portfolio-beta-livid-60.vercel.app/)
+- **LinkedIn:** [Tamires Alves](https://www.linkedin.com/in/tamires-alves-b1baa4277/)
+- **GitHub:** [@tamiresalves024](https://github.com/tamiresalves024)
+- **Email:** tamires.alves024@gmail.com
+
+---
+
+Made with 💗 by Tamires Alves
